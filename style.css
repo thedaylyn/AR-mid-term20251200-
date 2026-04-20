@@ -1,0 +1,355 @@
+.screen{
+    display: none;
+}
+.screen.active{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100vh;
+}
+#screen1{
+    padding-bottom: 100px;
+}
+.screen1-1img{
+    width: 650px;
+    height:auto;
+    display: block;
+}
+.screen1-1txt{
+    font-size: 90px;
+    font-weight: 500;
+    color: black;
+    display: block;
+    margin-left: 50px;
+}
+#screen1 button{
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.7);
+    display: block;
+    margin-right: 50px;
+    margin-left: auto;
+    margin-top: 200px;
+    color: white;
+    background-color: #034EA2;
+    opacity: 0.7;
+    border: none;
+    border-radius: 1000px;
+    padding: 20px 48px;
+    font-size: 38px;
+}
+#screen2 {
+    justify-content: flex-start;
+    padding-top: 0px;
+    height:100vh;
+    overflow-y:scroll;
+}
+.screen2-banner{
+    position: relative;
+}
+.screen2-1img{
+    width: 100%;
+    height:auto;
+    display: block;
+}
+.screen2-1txt{
+    position: absolute;
+    top: 35%;
+    right:30px;
+    transform: translateY(-65%);
+    font-size: 80px;
+    font-weight: 500;
+    color: white;
+    text-align: right;
+}
+.screen2-2txt{
+    font-size: 60px;
+    font-weight: 600;
+    color: black;
+    margin-left: 30px;
+    margin-top: 110px;
+    margin-bottom: 120px;
+}
+.screen2-2img{
+    width: 700px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    margin-bottom: 20px;
+}
+.screen2-3img{
+    width: 200px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+.screen2-3txt{
+    font-size: 60px;
+    font-weight: 600;
+    color: black;
+    margin-left: 30px;
+    margin-top: 200px;
+    margin-bottom: 50px;
+}
+.spec{
+    display: flex;
+    gap: 50px;
+    margin: 20px 30px;
+}
+.spec-box{
+    flex: 1;
+    background: #f6f6f6;
+    border-radius: 100px;
+    padding: 20px;
+    text-align: center;
+}
+.spec-m{
+    font-size: 50px;
+    color: gray;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+.spec-v{
+    font-size: 110px;
+    font-weight: 650;
+    color: black;
+    margin-bottom: 10px;
+    margin-top: 70px;
+}
+.spec-C{
+    font-size: 50px;
+    font-weight: 550;
+}
+.spec-g{
+    font-size: 40px;
+    color: gray;
+    margin-bottom: 15px;
+    margin-top: 5px;
+    font-weight: 500;
+}
+.screen2-4img{
+    width: 700px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    margin-top: 170px;
+    margin-bottom: 170px;
+}
+.screen2-5img{
+    width: 800px;
+    height: auto;
+    padding-left: 30px;
+}
+.screen2-4txt{
+    font-size: 50px;
+    color: black;
+    font-weight: 610;
+    margin-left: 30px;
+    margin-bottom: 10px;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+.screen2-5txt{
+    font-size: 34px;
+    color: gray;
+    font-weight: 500;
+    margin-left: 30px;
+    margin-bottom: 10px;
+    margin-top: 5px;
+    margin-left: 30px;
+}
+#screen2 button{
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.7);
+    display: block;
+    margin-right: 50px;
+    margin-left: auto;
+    margin-top: 200px;
+    margin-bottom: 150px;
+    color: white;
+    background-color: #034EA2;
+    opacity: 0.7;
+    border: none;
+    border-radius: 1000px;
+    padding: 20px 48px;
+    font-size: 38px;
+}
+#screen3 {
+    justify-content: flex-start;
+    padding-top: 0px;
+    height:100vh;
+}
+.screen3-1img{
+    width: 450px;
+    height: auto;
+    padding-left: 5px;
+    padding-bottom: 55px;
+    padding-top: 60px;
+}
+.screen3-2img{
+    width: 800px;
+    height: auto;
+    padding-left: 30px;
+}
+.screen3-1txt{
+    color:black;
+    font-size: 60px;
+    font-weight: 610;
+    margin-top: 50px;
+    margin-left: 30px;
+    margin-bottom: 5px;
+}
+.screen3-2txt{
+    color:gray;
+    font-size: 34px;
+    font-weight: 500;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+.screen3-3txt{
+    text-align: center;
+    color: black;
+    font-size: 59px;
+    font-weight: 600;
+    margin-top: 170px;
+    margin-left: 30px;
+}
+#screen3 button{
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.7);
+    display: block;
+    margin-right: 50px;
+    margin-left: auto;
+    margin-top: 200px;
+    color: white;
+    background-color: #034EA2;
+    opacity: 0.7;
+    border: none;
+    border-radius: 1000px;
+    padding: 20px 48px;
+    font-size: 38px;
+}
+.screen4-1txt{
+    color: gray;
+    font-size: 60px;
+    font-weight: 590;
+    text-align: center;
+}
+.screen4-2txt{
+    color: black;
+    font-size: 70px;
+    font-weight: 600;
+    margin-top: 90px;
+    text-align: center;
+}
+#screen4 button{
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.7);
+    display: block;
+    margin-right: 50px;
+    margin-left: auto;
+    margin-top: 200px;
+    color: white;
+    background-color: #034EA2;
+    opacity: 0.7;
+    border: none;
+    border-radius: 1000px;
+    padding: 20px 48px;
+    font-size: 38px;
+}
+#screen5 {
+  justify-content: flex-start;
+  padding: 20px;
+}
+.screen5-1txt {
+  font-size: 55px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+#imageInput {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  overflow: hidden;
+}
+.file-upload-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+  margin-left: 10px;
+}
+#fileNameDisplay {
+  font-size: 24px;
+  font-weight: 500;
+  color: #333;
+}
+.file-label {
+  display: inline-block;
+  padding: 14px 30px;
+  font-size: 30px;
+  font-weight: 500;
+  color: white;
+  background-color: #034EA2;
+  opacity: 0.7;
+  border-radius: 1000px;
+  cursor: pointer;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+}
+#screen5 .buttons {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 10px 0 20px 10px;
+}
+#arBtn {
+  padding: 12px 28px;
+  font-size: 30px;
+  font-weight: 500;
+  background-color: #034EA2;
+  opacity: 0.7;
+  background-color: white;
+  border: 2px solid #ccc;
+  border-radius: 1000px;
+  cursor: pointer;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+}
+#arBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+model-viewer {
+  width: 100%;
+  height: 500px;
+  background: #d4d4d4;
+  margin-top: 10px;
+  border-radius: 12px;
+}
+#msg {
+  margin-top: 10px;
+  color: #666;
+  font-size: 13px;
+}
+.audio-controls {
+    text-align: left;
+    margin-left: 50px;
+    display: block;
+}
+
+.mute {
+    margin: 0 !important;
+    background-color: rgba(255, 255, 255, 0.8);
+    border: 2px solid #034EA2;
+    color: #034EA2;
+    opacity: 0.7;
+    padding: 15px 35px;
+    font-size: 30px;
+    font-weight: 600;
+    border-radius: 1000px;
+    cursor: pointer;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.mute:hover {
+    background-color: #034EA2;
+    color: white;
+    opacity: 1;
+}
